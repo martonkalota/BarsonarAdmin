@@ -1,0 +1,22 @@
+﻿<Window x:Class="BarsonarAdmin.PhotoEditor"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Fotó Szerkesztő" Height="320" Width="350" WindowStartupLocation="CenterOwner">
+	<StackPanel Margin="20">
+		<TextBlock Text="Fájltípus (pl. jpg):"/>
+		<TextBox Text="{Binding type}" Margin="0,5"/>
+
+		<TextBlock Text="Elérési út (Location):"/>
+		<TextBox Text="{Binding location}" Margin="0,5"/>
+
+		<TextBlock Text="User ID:"/>
+		<TextBox Text="{Binding userID}" Margin="0,5"/>
+
+		<TextBlock Text="Place ID:"/>
+		<TextBox Text="{Binding placeID}" Margin="0,5"/>
+
+		<CheckBox Content="Jóváhagyva" IsChecked="{Binding approved}" Margin="0,10"/>
+
+		<Button Content="Mentés" Click="Save_Click" IsDefault="True"/>
+	</StackPanel>
+</Window>

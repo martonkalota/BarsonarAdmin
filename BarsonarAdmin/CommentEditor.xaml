@@ -1,0 +1,22 @@
+﻿<Window x:Class="BarsonarAdmin.CommentEditor"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Komment Szerkesztő" Height="380" Width="350" WindowStartupLocation="CenterOwner">
+	<StackPanel Margin="20">
+		<TextBlock Text="Komment tartalma:"/>
+		<TextBox Text="{Binding commentText}" Height="60" TextWrapping="Wrap" Margin="0,5"/>
+
+		<TextBlock Text="Értékelés (1-5):"/>
+		<TextBox Text="{Binding rating}" Margin="0,5"/>
+
+		<TextBlock Text="User ID:"/>
+		<TextBox Text="{Binding userID}" Margin="0,5"/>
+
+		<TextBlock Text="Place ID:"/>
+		<TextBox Text="{Binding placeID}" Margin="0,5"/>
+
+		<CheckBox Content="Jóváhagyva" IsChecked="{Binding approved}" Margin="0,10"/>
+
+		<Button Content="Mentés" Click="Save_Click" IsDefault="True"/>
+	</StackPanel>
+</Window>

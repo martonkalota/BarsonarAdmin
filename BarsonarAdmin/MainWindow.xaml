@@ -1,0 +1,66 @@
+﻿<Window x:Class="BarsonarAdmin.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Barsonar Admin Center" Height="650" Width="1000" WindowStartupLocation="CenterScreen">
+	<TabControl Margin="10">
+		<TabItem Header="Places">
+			<DockPanel>
+				<StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="5">
+					<Button Content="Refresh" Click="LoadPlaces" Width="80" Margin="2"/>
+					<Button Content="Add" Click="AddPlace" Width="80" Margin="2" Background="LightGreen"/>
+					<Button Content="Edit" Click="EditPlace" Width="80" Margin="2"/>
+					<Button Content="Delete" Click="DeletePlace" Width="80" Margin="2" Background="LightCoral"/>
+				</StackPanel>
+				<DataGrid x:Name="dgMain" AutoGenerateColumns="True" IsReadOnly="True" SelectionMode="Single"/>
+			</DockPanel>
+		</TabItem>
+
+		<TabItem Header="Users">
+			<DockPanel>
+				<StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="5">
+					<Button Content="Refresh" Click="LoadUsers" Width="80" Margin="2"/>
+					<Button Content="Add" Click="AddUser" Width="80" Margin="2" Background="LightGreen"/>
+					<Button Content="Edit" Click="EditUser" Width="80" Margin="2"/>
+					<Button Content="Delete" Click="DeleteUser" Width="80" Margin="2" Background="LightCoral"/>
+				</StackPanel>
+				<DataGrid x:Name="dgUsers" AutoGenerateColumns="True" IsReadOnly="True" SelectionMode="Single"/>
+			</DockPanel>
+		</TabItem>
+
+		<TabItem Header="Comments">
+			<DockPanel>
+				<StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="5">
+					<Button Content="Refresh" Click="LoadComments" Width="80" Margin="2"/>
+					<Button Content="Add" Click="AddComment" Width="80" Margin="2" Background="LightGreen"/>
+					<Button Content="Edit" Click="EditComment" Width="80" Margin="2"/>
+					<Button Content="Delete" Click="DeleteComment" Width="80" Margin="2" Background="LightCoral"/>
+				</StackPanel>
+				<DataGrid x:Name="dgComments" AutoGenerateColumns="True" IsReadOnly="True" SelectionMode="Single"/>
+			</DockPanel>
+		</TabItem>
+
+		<TabItem Header="News">
+			<DockPanel>
+				<StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="5">
+					<Button Content="Refresh" Click="LoadNews" Width="80" Margin="2"/>
+					<Button Content="Add" Click="AddNews" Width="80" Margin="2" Background="LightGreen"/>
+					<Button Content="Edit" Click="EditNews" Width="80" Margin="2"/>
+					<Button Content="Delete" Click="DeleteNews" Width="80" Margin="2" Background="LightCoral"/>
+				</StackPanel>
+				<DataGrid x:Name="dgNews" AutoGenerateColumns="True" IsReadOnly="True" SelectionMode="Single"/>
+			</DockPanel>
+		</TabItem>
+
+		<TabItem Header="Photos">
+			<DockPanel>
+				<StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="5">
+					<Button Content="Refresh" Click="LoadPhotos" Width="80" Margin="2"/>
+					<Button Content="Add" Click="AddPhoto" Width="80" Margin="2" Background="LightGreen"/>
+					<Button Content="Edit" Click="EditPhoto" Width="80" Margin="2"/>
+					<Button Content="Delete" Click="DeletePhoto" Width="80" Margin="2" Background="LightCoral"/>
+				</StackPanel>
+				<DataGrid x:Name="dgPhotos" AutoGenerateColumns="True" IsReadOnly="True" SelectionMode="Single"/>
+			</DockPanel>
+		</TabItem>
+	</TabControl>
+</Window>

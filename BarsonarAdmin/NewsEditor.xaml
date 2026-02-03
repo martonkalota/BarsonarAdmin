@@ -1,0 +1,19 @@
+﻿<Window x:Class="BarsonarAdmin.NewsEditor"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Hír Szerkesztő" Height="350" Width="400" WindowStartupLocation="CenterOwner">
+	<StackPanel Margin="20">
+		<TextBlock Text="Hír szövege:"/>
+		<TextBox Text="{Binding text}" Height="100" TextWrapping="Wrap" AcceptsReturn="True" Margin="0,5"/>
+
+		<TextBlock Text="Helyszín ID:"/>
+		<TextBox Text="{Binding placeID}" Margin="0,5"/>
+
+		<TextBlock Text="Szerző (User) ID:"/>
+		<TextBox Text="{Binding userID}" Margin="0,5"/>
+
+		<CheckBox Content="Jóváhagyva" IsChecked="{Binding approved}" Margin="0,10"/>
+
+		<Button Content="Mentés" Click="Save_Click" IsDefault="True"/>
+	</StackPanel>
+</Window>
